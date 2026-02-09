@@ -412,7 +412,7 @@ async function handleTool(name: string, args: Record<string, unknown>): Promise<
 // Create and start server
 const server = new Server(
   {
-    name: "dwarf-fortress",
+    name: "df-sdk",
     version: "0.3.0",
   },
   {
@@ -449,4 +449,4 @@ server.setRequestHandler(CallToolRequestSchema, async (request) => {
 
 const transport = new StdioServerTransport();
 await server.connect(transport);
-console.error("dwarf-fortress v0.3.0 MCP server started");
+console.error("df-sdk v0.3.0 MCP server started");

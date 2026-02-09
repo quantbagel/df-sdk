@@ -4,7 +4,7 @@ globs: "*.ts, *.tsx, *.html, *.css, *.js, *.jsx, package.json"
 alwaysApply: false
 ---
 
-# ClaudeDF - MCP for Dwarf Fortress
+# df-sdk - MCP for Dwarf Fortress
 
 This is an MCP server that enables Claude to play Dwarf Fortress via DFHack.
 

@@ -1,11 +1,11 @@
 {
-  "name": "claudedf",
+  "name": "df-sdk",
   "version": "0.1.0",
   "description": "MCP server for Claude to play Dwarf Fortress",
   "module": "src/mcp-server.ts",
   "type": "module",
   "bin": {
-    "claudedf": "./src/mcp-server.ts"
+    "df-sdk": "./src/mcp-server.ts"
   },
   "scripts": {
     "start": "bun run src/mcp-server.ts",

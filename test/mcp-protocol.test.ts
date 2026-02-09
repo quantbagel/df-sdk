@@ -45,7 +45,7 @@ describe("MCP Protocol", () => {
 
     const parsed = parseMCPResponse(response);
     expect(parsed).toBeTruthy();
-    expect((parsed as any).result?.serverInfo?.name).toBe("dwarf-fortress");
+    expect((parsed as any).result?.serverInfo?.name).toBe("df-sdk");
   });
 
   test("tools/list returns tool definitions", async () => {

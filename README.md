@@ -1,4 +1,4 @@
-# ClaudeDF
+# df-sdk
 
 MCP server that enables Claude to play Dwarf Fortress. Part of an eval to test LLM capabilities in complex resource management and governance.
 
@@ -39,9 +39,9 @@ Add to your Claude Code MCP configuration (`~/.claude/mcp.json`):
 ```json
 {
   "mcpServers": {
-    "dwarf-fortress": {
+    "df-sdk": {
       "command": "bun",
-      "args": ["run", "/path/to/claudedf/index.ts"]
+      "args": ["run", "/path/to/df-sdk/index.ts"]
     }
   }
 }
